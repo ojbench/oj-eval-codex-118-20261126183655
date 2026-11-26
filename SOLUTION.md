@@ -35,3 +35,12 @@ result is `1/36`, as stated in the sample source comment, rather than `1296/1`.
 The submission client originally lacked the `submit_code` method called by its
 CLI. The method now posts the source and language to the problem submit endpoint
 and records the returned submission ID using the existing logger.
+
+## Judge result
+
+- Submitted solution commit: `3402b389e58243d06a4cf7a9cf163b3c40ef17b0`.
+- Submission ID: `879614`, problem `2558`, language `cpp`.
+- Result: Accepted, 100/100, all 20 test points passed.
+- Reported total time: 37 ms; peak memory: 4,227,072 bytes.
+- The first API request timed out without returning an ID. A retry returned the
+  accepted submission above. No further submissions were made.
